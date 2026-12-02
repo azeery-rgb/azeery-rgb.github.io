@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Azeery Adnan, Penasihat Jualan Perodua: kereta baharu, harga dan pinjaman</title>
-<meta name="description" content="Tanya harga, semak kelayakan pinjaman dan tempah pandu uji Perodua melalui WhatsApp. Axia dari RM33,900, Myvi dari RM48,500.">
+<title>Azeery Adnan, Penasihat Jualan Perodua Kota Bharu: harga dan pinjaman</title>
+<meta name="description" content="Penasihat jualan Perodua di Kota Bharu, Kelantan. Tanya harga, semak kelayakan pinjaman dan tempah pandu uji Perodua melalui WhatsApp. Axia dari RM33,900, Myvi dari RM48,500.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kereta Perodua baharu, urus terus melalui WhatsApp">
 <meta property="og:description" content="Harga OTR, anggaran ansuran dan pandu uji untuk Axia, Bezza, Myvi, Ativa, Alza, Aruz, Traz dan QV-E.">
@@ -69,9 +69,12 @@
   .docs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
   .docs span { background: var(--surface); border-radius: 999px; padding: 8px 14px; font-size: var(--t-small); }
   .note { font-size: var(--t-small); color: var(--muted); }
+  .visit-addr { font-style: normal; font-family: var(--font-display); font-size: clamp(22px, 2vw, 28px); line-height: 1.3; }
+  .map-frame { position: relative; overflow: hidden; border-radius: var(--r-lg); background: var(--surface); min-height: 440px; }
+  .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .chat-frame { background: var(--surface); border-radius: var(--r-lg); padding: clamp(24px, 4vw, 56px); display: grid; place-items: center; height: 100%; min-height: 440px; }
   .chat-frame .ui-chat { width: min(100%, 420px); }
-  @media (max-width: 639px) { .nav .role { display: none; } .chat-frame { min-height: 0; padding: 16px; } .steps-list { grid-template-columns: 1fr; } .calc__row { grid-template-columns: 1fr; } .hero__media { height: 360px; } .models-type { display: grid; grid-template-columns: 1fr 1fr; align-content: center; column-gap: 16px; font-size: 34px; line-height: 1.1; } }
+  @media (max-width: 639px) { .map-frame { min-height: 300px; } .nav .role { display: none; } .chat-frame { min-height: 0; padding: 16px; } .steps-list { grid-template-columns: 1fr; } .calc__row { grid-template-columns: 1fr; } .hero__media { height: 360px; } .models-type { display: grid; grid-template-columns: 1fr 1fr; align-content: center; column-gap: 16px; font-size: 34px; line-height: 1.1; } }
 </style>
 </head>
 <body>
@@ -99,6 +102,7 @@
       <div class="nav__item"><a class="nav__link" href="#harga">Harga model</a></div>
       <div class="nav__item"><a class="nav__link" href="#ansuran">Ansuran</a></div>
       <div class="nav__item"><a class="nav__link" href="#langkah">Cara beli</a></div>
+      <div class="nav__item"><a class="nav__link" href="#lokasi">Lokasi</a></div>
       <div class="nav__item"><a class="nav__link" href="#soalan">Soalan</a></div>
     </nav>
     <div class="nav__actions">
@@ -212,13 +216,32 @@
     </div>
   </section>
 
+  <section class="section" id="lokasi" aria-labelledby="lokasi-h">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <div class="section-head">
+          <h2 id="lokasi-h">Bilik pameran di Kota Bharu</h2>
+          <p>Datang untuk pandu uji, lihat warna sebenar dan bincang pinjaman secara bersemuka.</p>
+        </div>
+        <address class="visit-addr">Lot 2309 Batu 4 Jalan Kuala Krai,<br>15150 Kota Bharu, Kelantan</address>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://maps.app.goo.gl/HpEZBNo6LpMsQ4AF7" target="_blank" rel="noopener">Buka di Google Maps</a>
+          <a class="btn btn--secondary" data-wa data-wa-text="Saya mahu datang ke bilik pameran untuk pandu uji." href="https://wa.me/60193685562">Tetapkan pandu uji</a>
+        </div>
+      </div>
+      <div class="span-6 start-7 map-frame">
+        <iframe src="https://www.google.com/maps?q=Lot+2309+Batu+4+Jalan+Kuala+Krai,+15150+Kota+Bharu,+Kelantan&amp;output=embed" title="Peta bilik pameran di Jalan Kuala Krai, Kota Bharu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="soalan" aria-labelledby="soalan-h">
     <div class="wrap grid grid--top">
       <div class="span-5"><div class="section-head"><h2 id="soalan-h">Soalan pembeli</h2></div></div>
       <div class="faq span-6 start-7">
         <div class="faq__item"><h3>Harga ini termasuk apa?</h3><p>Harga OTR termasuk cukai jalan dan pendaftaran, tanpa insurans. Insurans dikira ikut kereta dan profil anda.</p></div>
         <div class="faq__item"><h3>Berapa gaji untuk lulus pinjaman?</h3><p>Ia bergantung pada model, deposit, komitmen sedia ada dan bank. Hantar slip gaji, dan saya semak dengan bank untuk anda.</p></div>
-        <div class="faq__item"><h3>Boleh pandu uji dahulu?</h3><p>Boleh. Tanya di WhatsApp untuk hari dan masa pandu uji di bilik pameran.</p></div>
+        <div class="faq__item"><h3>Boleh pandu uji dahulu?</h3><p>Boleh. Pandu uji di bilik pameran Batu 4 Jalan Kuala Krai, Kota Bharu. Tanya di WhatsApp untuk hari dan masa.</p></div>
         <div class="faq__item"><h3>Ada promosi bulan ini?</h3><p>Perodua selalu ada promosi bulanan untuk beberapa model. Tanya di WhatsApp untuk tawaran bulan ini.</p></div>
         <div class="faq__item"><h3>Boleh beli secara tunai?</h3><p>Boleh. Anda bayar penuh selepas tempahan, tanpa permohonan pinjaman bank.</p></div>
         <div class="faq__item"><h3>Berapa lama kereta sampai?</h3><p>Ia bergantung pada model, warna dan stok. Saya beritahu anggaran tarikh serahan semasa anda menempah.</p></div>
@@ -240,10 +263,11 @@
       <div class="grid">
         <div class="span-6 stack-4">
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span><span data-advisor>Azeery Adnan<span class="role">, Penasihat Jualan Perodua</span></span></a>
+          <p class="footer__lede">Bilik pameran: <a href="https://maps.app.goo.gl/HpEZBNo6LpMsQ4AF7" target="_blank" rel="noopener">Lot 2309 Batu 4 Jalan Kuala Krai, 15150 Kota Bharu, Kelantan</a></p>
           <p class="footer__lede">Halaman penasihat jualan individu, bukan laman rasmi Perodua.</p>
         </div>
         <div class="span-3 start-7 footer__col"><h3>Model</h3><ul><li><a href="#harga">Harga model</a></li><li><a href="#ansuran">Anggaran ansuran</a></li></ul></div>
-        <div class="span-3 footer__col"><h3>Membeli</h3><ul><li><a href="#langkah">Cara beli</a></li><li><a href="#soalan">Soalan pembeli</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Membeli</h3><ul><li><a href="#langkah">Cara beli</a></li><li><a href="#soalan">Soalan pembeli</a></li><li><a href="#lokasi">Lokasi bilik pameran</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 <span data-advisor>Azeery Adnan<span class="role">, Penasihat Jualan Perodua</span></span>. Perodua dan nama model ialah tanda dagangan pemiliknya.</span>
