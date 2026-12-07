@@ -107,6 +107,15 @@ body.ended .promo{display:none!important}
 @media(max-width:760px){.hero,.loc{grid-template-columns:minmax(0,1fr)}.hero .media{order:-1}.cards,.why,.steps{grid-template-columns:minmax(0,1fr)}section{padding:36px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<!-- Google tag (Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16575325807"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-16575325807');
+</script>
+<!-- Tamat Google tag -->
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -267,7 +276,7 @@ fbq('track','PageView');
 
 <footer>
   <div class="wrap">
-    Halaman peribadi Azeery Adnan, penasihat jualan Perodua Sales Wakaf Che Yeh. Bukan laman web rasmi Perodua.<br>Halaman ini menggunakan Meta Pixel untuk mengukur prestasi iklan Facebook dan Instagram.<br>Showroom: Lot 2309, Batu 4, Jalan Kuala Krai, 15150 Kota Bharu, Kelantan · WhatsApp 019-368 5562
+    Halaman peribadi Azeery Adnan, penasihat jualan Perodua Sales Wakaf Che Yeh. Bukan laman web rasmi Perodua.<br>Halaman ini menggunakan Meta Pixel dan Google tag untuk mengukur prestasi iklan.<br>Showroom: Lot 2309, Batu 4, Jalan Kuala Krai, 15150 Kota Bharu, Kelantan · WhatsApp 019-368 5562
   </div>
 </footer>
 
@@ -313,8 +322,9 @@ fbq('track','PageView');
     }
     if (typeof window.gtag !== 'function') return;
     window.gtag('event', type === 'wa' ? 'whatsapp_click' : 'phone_click', {variant: a.dataset.variant || 'umum', source: src || 'langsung'});
-    // Selepas cipta tindakan penukaran dalam Google Ads, buang // pada baris di bawah dan isi label:
-    // window.gtag('event', 'conversion', {send_to: type === 'wa' ? 'AW-XXXXXXXXX/WA_LABEL' : 'AW-XXXXXXXXX/TEL_LABEL'});
+    // Penukaran Google Ads: isi label tindakan penukaran "Klik WhatsApp" dan "Klik telefon"
+    const AW_LABELS = {wa: '', tel: ''};
+    if (AW_LABELS[type]) window.gtag('event', 'conversion', {send_to: 'AW-16575325807/' + AW_LABELS[type]});
   });
 }
 </script>
