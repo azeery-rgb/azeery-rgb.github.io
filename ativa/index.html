@@ -107,8 +107,20 @@ body.ended .promo{display:none!important}
 @media(max-width:760px){.hero,.loc{grid-template-columns:minmax(0,1fr)}.hero .media{order:-1}.cards,.why,.steps{grid-template-columns:minmax(0,1fr)}section{padding:36px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1458262299215529');
+fbq('track','PageView');
+</script>
+<!-- Tamat Meta Pixel -->
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1458262299215529&amp;ev=PageView&amp;noscript=1"></noscript>
 <div class="ended-msg">Promosi rebat Ativa telah tamat pada 31 Disember 2026. WhatsApp saya untuk tawaran terkini.</div>
 
 
@@ -255,7 +267,7 @@ body.ended .promo{display:none!important}
 
 <footer>
   <div class="wrap">
-    Halaman peribadi Azeery Adnan, penasihat jualan Perodua Sales Wakaf Che Yeh. Bukan laman web rasmi Perodua.<br>Showroom: Lot 2309, Batu 4, Jalan Kuala Krai, 15150 Kota Bharu, Kelantan · WhatsApp 019-368 5562
+    Halaman peribadi Azeery Adnan, penasihat jualan Perodua Sales Wakaf Che Yeh. Bukan laman web rasmi Perodua.<br>Halaman ini menggunakan Meta Pixel untuk mengukur prestasi iklan Facebook dan Instagram.<br>Showroom: Lot 2309, Batu 4, Jalan Kuala Krai, 15150 Kota Bharu, Kelantan · WhatsApp 019-368 5562
   </div>
 </footer>
 
@@ -288,11 +300,18 @@ body.ended .promo{display:none!important}
     a.target = '_blank'; a.rel = 'noopener';
   }
 
-  // Penukaran: setiap klik WhatsApp atau telefon dihantar ke Google Ads / GA4 jika tag dipasang
+  // Penukaran: setiap klik WhatsApp atau telefon dihantar ke Meta Pixel, dan ke Google Ads / GA4 jika tag dipasang
+  const adCode = new URLSearchParams(location.search).get('utm_content') || '';
   document.addEventListener('click', e => {
     const a = e.target.closest('a[data-track]');
-    if (!a || typeof window.gtag !== 'function') return;
+    if (!a) return;
     const type = a.dataset.track;
+    const info = {content_name: type === 'wa' ? 'WhatsApp' : 'Telefon', content_category: a.dataset.variant || 'umum', source: src || 'langsung', ad: adCode};
+    if (typeof window.fbq === 'function') {
+      window.fbq('track', 'Contact', info);
+      window.fbq('trackCustom', type === 'wa' ? 'WhatsAppClick' : 'PhoneClick', info);
+    }
+    if (typeof window.gtag !== 'function') return;
     window.gtag('event', type === 'wa' ? 'whatsapp_click' : 'phone_click', {variant: a.dataset.variant || 'umum', source: src || 'langsung'});
     // Selepas cipta tindakan penukaran dalam Google Ads, buang // pada baris di bawah dan isi label:
     // window.gtag('event', 'conversion', {send_to: type === 'wa' ? 'AW-XXXXXXXXX/WA_LABEL' : 'AW-XXXXXXXXX/TEL_LABEL'});
